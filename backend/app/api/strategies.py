@@ -15,18 +15,27 @@ router = APIRouter(prefix="/api/strategies", tags=["strategies"])
 @router.get("")
 async def list_strategies():
     strategy_descriptions = {
-        "龙头突破": "突破新高+放量确认+均线上方",
-        "小盘弹性": "小市值+高弹性+成交量放大",
-        "放量强势": "异常放量+价格强势+短期趋势",
-        "回踩均线": "回调至均线支撑+缩量企稳",
-        "异常放量风险": "极端放量+价格停滞（潜在出货）",
-        "板块主线联动": "热点板块+个股领先+产业链联动",
+        "leader_breakout": "突破新高+放量确认+均线上方",
+        "small_cap_elasticity": "小市值+高弹性+成交量放大",
+        "volume_strength": "异常放量+价格强势+短期趋势",
+        "pullback_ma": "回调至均线支撑+缩量企稳",
+        "abnormal_volume_risk": "极端放量+价格停滞（潜在出货）",
+        "sector_mainline": "热点板块+个股领先+产业链联动",
+    }
+    strategy_display_names = {
+        "leader_breakout": "龙头突破",
+        "small_cap_elasticity": "小盘弹性",
+        "volume_strength": "放量强势",
+        "pullback_ma": "回踩均线",
+        "abnormal_volume_risk": "异常放量风险",
+        "sector_mainline": "板块主线联动",
     }
     return {
         "success": True,
         "data": [
             {
-                "name": s.name,
+                "name": strategy_display_names.get(s.name, s.name),
+                "internal_name": s.name,
                 "status": "active",
                 "version": s.version,
                 "description": strategy_descriptions.get(s.name, ""),
