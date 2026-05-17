@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+.venv/
+venv/
+.env
+*.env.local
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+logs/*.log
+*.db
+*.sqlite3
+postgres_data/
+
+# Sensitive
+*.pem
+*.key
+credentials.json
+secret_box.json

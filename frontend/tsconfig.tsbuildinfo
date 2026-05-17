@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/navlayout.tsx","./src/lib/api.ts","./src/pages/dashboardpage.tsx","./src/pages/marketscanpage.tsx","./src/pages/papertradingpage.tsx","./src/pages/providerpage.tsx","./src/pages/reportpage.tsx","./src/pages/stockanalysispage.tsx","./src/pages/strategypage.tsx","./src/pages/watchlistpage.tsx"],"version":"5.9.3"}
